@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAK81wYxA+o0umwAgfdIpzpwAAAAACAAAAAAAQZgAAAAEAACAAAABefbgLeOQijteL7gm9j0cwCwPqmIIBXm011sKtXMpjBQAAAAAOgAAAAAIAACAAAACSmyXhQgGIbznKgxGmAskjZ7DdAeE5GDGLRNx9flylRCAAAAAF8s79nUdaPYz7KhzNs0O08454lI6vfKozqT6I8rnsLUAAAACStDOZhZkQeYLI4jtYJI2QTXCx/laEmg9JmgSmica1a3RLxFCOU2Gr+9q22p7z3qmCY0Bj9qUiyv7xtCgAgTJ8</EncryptedPassword>
+    <_PublishTargetUrl>ftp://ftp.berkayturk.com/http</_PublishTargetUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="admin.aspx">
+      <publishTime>05/18/2019 13:35:19</publishTime>
+    </File>
+    <File Include="admingiris.aspx">
+      <publishTime>05/18/2019 13:37:29</publishTime>
+    </File>
+    <File Include="admintaslak.Master">
+      <publishTime>05/18/2019 13:42:03</publishTime>
+    </File>
+    <File Include="berkayturk.accdb">
+      <publishTime>05/18/2019 14:39:19</publishTime>
+    </File>
+    <File Include="bin/berkayturk.dll">
+      <publishTime>05/18/2019 15:19:31</publishTime>
+    </File>
+    <File Include="bin/berkayturk.pdb">
+      <publishTime>05/18/2019 15:19:31</publishTime>
+    </File>
+    <File Include="bs/css/bootstrap-theme.css">
+      <publishTime>05/18/2019 12:54:24</publishTime>
+    </File>
+    <File Include="bs/css/bootstrap-theme.css.map">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/bootstrap-theme.min.css">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/bootstrap-theme.min.css.map">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/bootstrap.css">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/bootstrap.css.map">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/bootstrap.min.css">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/bootstrap.min.css.map">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/menu.css">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/rsm/admin.png">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/rsm/adminlogo.png">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/rsm/admn.jpg">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ana1.jpg">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ana2.jpg">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ana3.jpg">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/rsm/asp.jpg">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/rsm/bg.jpg">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/rsm/cog.png">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/rsm/excel.jpg">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/rsm/HTML.jpg">
+      <publishTime>05/18/2019 12:54:25</publishTime>
+    </File>
+    <File Include="bs/css/rsm/kurumsal1.jpg">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/kurumsal2.jpg">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/logo.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/logoo.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/network.jpg">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/oficce.jpg">
+      <publishTime>05/18/2019 14:39:08</publishTime>
+    </File>
+    <File Include="bs/css/rsm/pc.jpg">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/php.JPG">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/HP.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/intel.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/kahve-deryası.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/Koc.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/logo.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/logo1.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/logo11.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/logo111.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/logoo.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/logoo2.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/logoo22.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/logoo222.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/meb.png">
+      <publishTime>05/18/2019 12:54:26</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/sabancı.png">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/Total.png">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/türkkızılay.png">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/css/rsm/ref/uskudar-belediyesi.png">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/css/rsm/s1.jpg">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/css/rsm/s2.jpg">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/css/rsm/s3.jpg">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/css/rsm/s4.jpg">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/css/rsm/siyah.jpg">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/css/rsm/word.jpg">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/css/rsm/yukaricik.png">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/css/stil.css">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/fonts/glyphicons-halflings-regular.eot">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/fonts/glyphicons-halflings-regular.svg">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/fonts/glyphicons-halflings-regular.ttf">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/fonts/glyphicons-halflings-regular.woff">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/fonts/glyphicons-halflings-regular.woff2">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/js/bootstrap.js">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/js/bootstrap.min.js">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/js/java.js">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/js/java2.js">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/js/jquery-3.2.1.min.js">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/js/jquery-3.3.1.min.js">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/js/npm.js">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="bs/menu/bootstrap.min.css">
+      <publishTime>05/18/2019 12:54:27</publishTime>
+    </File>
+    <File Include="default.aspx">
+      <publishTime>05/18/2019 13:17:43</publishTime>
+    </File>
+    <File Include="giris.aspx">
+      <publishTime>05/18/2019 13:53:56</publishTime>
+    </File>
+    <File Include="iletisim.aspx">
+      <publishTime>05/18/2019 13:45:23</publishTime>
+    </File>
+    <File Include="iletsil.aspx">
+      <publishTime>05/18/2019 13:49:02</publishTime>
+    </File>
+    <File Include="iletyon.aspx">
+      <publishTime>05/18/2019 14:28:53</publishTime>
+    </File>
+    <File Include="islerimiz.aspx">
+      <publishTime>05/18/2019 14:27:16</publishTime>
+    </File>
+    <File Include="kayitol.aspx">
+      <publishTime>05/18/2019 13:54:57</publishTime>
+    </File>
+    <File Include="kurumsal.aspx">
+      <publishTime>05/18/2019 14:12:33</publishTime>
+    </File>
+    <File Include="menugncl.aspx">
+      <publishTime>05/18/2019 13:59:47</publishTime>
+    </File>
+    <File Include="menuyon.aspx">
+      <publishTime>05/18/2019 14:01:40</publishTime>
+    </File>
+    <File Include="oku.aspx">
+      <publishTime>05/18/2019 13:44:29</publishTime>
+    </File>
+    <File Include="refekle.aspx">
+      <publishTime>05/18/2019 14:02:58</publishTime>
+    </File>
+    <File Include="referans.aspx">
+      <publishTime>05/18/2019 14:04:20</publishTime>
+    </File>
+    <File Include="refgncl.aspx">
+      <publishTime>05/18/2019 14:05:25</publishTime>
+    </File>
+    <File Include="refsil.aspx">
+      <publishTime>05/18/2019 14:17:03</publishTime>
+    </File>
+    <File Include="reftum.aspx">
+      <publishTime>05/18/2019 14:18:30</publishTime>
+    </File>
+    <File Include="Taslak.Master">
+      <publishTime>05/18/2019 14:09:48</publishTime>
+    </File>
+    <File Include="uyesil.aspx">
+      <publishTime>05/18/2019 14:19:59</publishTime>
+    </File>
+    <File Include="uyeyon.aspx">
+      <publishTime>05/18/2019 14:23:58</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>05/18/2019 15:19:33</publishTime>
+    </File>
+    <File Include="website.publishproj">
+      <publishTime>05/18/2019 12:54:24</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
